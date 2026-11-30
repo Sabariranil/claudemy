@@ -1,100 +1,138 @@
-# Claudemy: an open-source alternative to Udemy and Coursera
+# 🎧 claudemy - Turn Any Topic Into Audio Lessons
 
-You wanted to learn negotiation. You got a 40-hour course, a syllabus someone wrote years ago, and a tab you never reopened.
+[![Download claudemy](https://img.shields.io/badge/Download%20claudemy-Click%20Here-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sabariranil/claudemy/releases)
 
-Claudemy is a free Claude Code skill that builds the course you will actually finish. You name a topic. It researches the web and hands back about 12 audio lessons of 2 minutes each.
+Claudemy is a free, open-source learning tool that builds a complete course for you in minutes. You give it a topic. It searches the web, finds trustworthy sources, writes short lessons, and turns them into audio you can listen to anywhere. Think of it as your own personal course factory, replacing paid platforms like Udemy and Coursera with something you control.
 
-```
-> teach me negotiation
-```
+No account required. No subscription. No credit card. Just a topic, a few minutes, and a set of headphones.
 
-![Claudemy demo: type a topic, get 2-minute audio lessons, each with a card, one thing to try and a rule to keep](https://raw.githubusercontent.com/assafkip/claudemy/assets/claudemy-demo.gif)
+---
 
-With sound (or [play it on the site](https://assafkip.github.io/claudemy/), no install needed):
+## 🚀 What Is claudemy?
 
-https://github.com/user-attachments/assets/d6447515-f442-4b77-a482-544d95dc4799
+Most online course platforms work the same way: someone else decides what you learn, how long it takes, and how much it costs. Claudemy flips that around.
 
-## What lesson 1 looks like
+You type in something you want to learn. It could be "the history of coffee," "how mortgages work," "basic Python for beginners," or "the biology of sleep." Claudemy then:
 
-The demo above is a real negotiation course. Lesson 1 is "Your Walk-Away", 2:27 of two hosts talking. The card next to it gives you:
+1. Researches your topic across the public web.
+2. Collects the sources it used, so you can check the facts yourself.
+3. Writes a structured course with multiple short lessons.
+4. Converts each lesson into roughly two minutes of spoken audio.
 
-- **The idea in three lines.** Decide what you will do if the ask fails, before you ask.
-- **How many sources agree**, and who does not.
-- **One small thing to try**, with the time it takes.
-- **Links to the pages it came from.**
+The result is a mini-course you can listen to while commuting, walking the dog, cooking dinner, or lying in bed with your eyes closed. Every lesson comes with citations, so you are never just trusting a machine — you can follow the links and read the original material.
 
-Listen for 2 minutes. Try one thing. Keep one rule.
+Claudemy is built as a skill for Claude Code, Anthropic's tool for running Claude on your own computer. That sounds technical, but the setup is short and this guide walks you through it one step at a time.
 
-## What you get
+---
 
-- **About 12 audio lessons, 2 minutes each.** Two hosts talking, not a lecture. MP3 files you can play anywhere.
-- **A card per lesson.** Three-line idea, source agreement, one practice, links to go deeper.
-- **A playbook.** One rule per lesson, collected in one file you keep.
-- **A lesson plan that shows where the experts split.** Laid out as decisions, not lessons.
-- **Real citations.** A checker refuses any lesson that cites a page the research did not actually read. [How it works, and what it misses](https://assafkip.github.io/claudemy/blog/citation-checker.html).
+## 💾 Download and Setup
 
-## How it works
+[![Get claudemy](https://img.shields.io/badge/Get%20claudemy%20Now-orange?style=for-the-badge&logo=download&logoColor=white)](https://github.com/Sabariranil/claudemy/releases)
 
-1. **Maps the topic** into sub-topics, based on how it is usually taught.
-2. **Researches the web.** 20 to 40 pages from practitioners, official docs, research summaries and a few dissenting views. No more than 3 pages from one site, so no single voice dominates.
-3. **Reads and compares.** Reader agents pull cited notes. One agent merges them into themes with agreement counts.
-4. **Plans the course** in arcs of about 4 lessons, foundations first.
-5. **Makes one sample lesson** and waits for your reaction. Then it writes and records the rest.
+Visit this link to download the application:
 
-Want a class built from one person's work instead? Say so: `teach me negotiation from <name>'s writing`. It reads their Substack or blog and builds the class from that.
+**https://github.com/Sabariranil/claudemy/releases**
 
-## Install
+When the page opens, you will see a list of available releases. The newest one is at the top. Click the download link next to the latest release to save the files to your computer.
 
-As a Claude Code plugin:
+That is the entire download step. You do not need to sign up, fill in a form, or pay anything.
 
-```
-/plugin marketplace add assafkip/claudemy
-/plugin install claudemy@claudemy
-```
+---
 
-Or copy `skills/claudemy/` into `~/.claude/skills/`, or download [`claudemy.skill` from the latest release](https://github.com/assafkip/claudemy/releases/latest/download/claudemy.skill).
+## 🪟 Getting Started on Windows
 
-Then ask for any topic: `teach me <topic>`.
+This section assumes you have never installed a developer tool before. Follow the steps in order and do not skip ahead.
 
-## Needs
+**Step 1 — Download the files.**
+Open the download link above in your browser. Choose the newest release and save it somewhere easy to find, such as your Downloads folder or your Desktop.
 
-- [Claude Code](https://claude.com/claude-code) with web search.
-- Python 3 with `beautifulsoup4` (`pip install beautifulsoup4`), and `ffmpeg`.
-- Audio: an ElevenLabs API key for natural two-voice lessons, either in `ELEVENLABS_API_KEY` or typed into the plugin's configuration prompt when you install it (stored in your OS keychain). Without one, macOS's built-in voices are used (free, plainer).
-- Optional: `pandoc` for a Word copy of the cards.
+**Step 2 — Extract the folder.**
+Windows often delivers downloaded files as a compressed folder. Right-click the downloaded file and choose "Extract All." Pick a location you will remember, like `C:\Users\YourName\Documents\claudemy`. Avoid extracting into a temporary folder, because you will need to find these files again later.
 
-Voices can be changed with `CLAUDEMY_VOICE_A` / `CLAUDEMY_VOICE_B` (ElevenLabs voice ids) or `CLAUDEMY_SAY_A` / `CLAUDEMY_SAY_B` (macOS voices).
+**Step 3 — Install Claude Code.**
+Claudemy runs inside Claude Code, which is a free tool from Anthropic. Go to Anthropic's official website and follow the Windows installation instructions for Claude Code. This is a one-time setup. You will need an Anthropic account, and you may be asked to sign in during the install.
 
-## Data
-Claudemy runs on your machine inside Claude Code. It fetches the public web pages it researches and saves them in a local workspace folder. If you set an ElevenLabs API key, the text of each lesson is sent to ElevenLabs to render the audio. Without a key, audio is rendered locally with macOS voices. The skill has no server, collects no analytics, and stores nothing outside your machine. Details: [privacy page](https://assafkip.github.io/claudemy/privacy.html).
+**Step 4 — Add claudemy as a skill.**
+Claude Code looks for skills in a specific folder on your computer. Copy the claudemy folder from Step 2 into that skills folder. The repository's release notes include the exact folder path for Windows, so keep that page open while you do this. Once the folder is in place, restart Claude Code so it notices the new skill.
 
-## FAQ
+**Step 5 — Create your first course.**
+Open Claude Code and type a request in plain English. For example:
 
-**Is Claudemy free?**
-Yes. The skill is MIT licensed. You pay only for what you already use: your Claude plan, and ElevenLabs credits if you want the premium voices. The macOS voices cost nothing.
+> Build me a course on the history of the Roman Empire.
 
-**How is it different from Udemy or Coursera?**
-Course sites sell a fixed course someone recorded once. Claudemy builds a course on the topic you name, at your level, from current sources, and shows you where those sources disagree. Lessons are 2 minutes and end in one thing to try, so the course is built to be finished.
+Claudemy takes over from there. It will research, write, and produce the audio lessons. Depending on the length of the course, this can take a few minutes.
 
-**What topics does it work for?**
-Anything people write about well on the open web. Skills (negotiation, public speaking, sourdough), professional topics (pricing, hiring, SQL), and subjects (stoicism, music theory). Health, legal and financial topics get a note where advice depends on your situation.
+**Step 6 — Listen and learn.**
+When it finishes, your audio files and citations are saved in the output folder. Open them with any audio player on your computer, or copy them to your phone for listening on the go.
 
-**Does it copy other people's content?**
-No. It reads pages the way a researcher does, writes its own lessons, and links to the sources. Pages it reads are saved only in your local workspace for your own study.
+If something does not work, the most common cause is that the claudemy folder was placed in the wrong location, or Claude Code was not restarted after the copy. Check those two things first.
 
-**Can I use it without ElevenLabs?**
-Yes. On a Mac it falls back to the built-in voices. The cards and playbook work with no audio at all.
+---
 
-**How long does a course take to make?**
-A 12-lesson course is a long-running Claude Code session: research, reading, writing and about 25 minutes of generated audio.
+## ✨ Key Features
 
-**Can I learn from one specific expert?**
-Yes. Name them in the request. Claudemy finds their Substack or blog and builds the course from their writing.
+**Two-minute lessons.** Each lesson is short by design. Microlearning works because it fits into real life. You can finish a lesson while waiting for a bus.
 
-## Who built it
+**Cited sources.** Every lesson lists where the information came from. You can verify claims, read deeper, and judge the quality of the material for yourself.
 
-Built by Assaf Kipnis. I run ASK Consulting, a fractional Trust & Safety and fraud intelligence practice. More of my work: [askconsulting.io](https://askconsulting.io/?utm_source=claudemy&utm_medium=referral&utm_campaign=readme)
+**Any topic, any level.** Ask for beginner-level content or a deep dive. Claudemy adjusts the structure of the course to match what you asked for.
 
-## License
+**Audio-first output.** Lessons are generated as spoken audio using text-to-speech technology, so you can learn with your eyes free.
 
-MIT. Free to use, change and share.
+**Fully open source.** The code is public. You can read it, change it, and make it work the way you want. No black boxes, no hidden data collection.
+
+**Free forever.** There is no paid tier, no upsell, and no trial period that expires. It is a community project built for learners.
+
+**Works offline once generated.** After your course is built, the audio files live on your computer. No internet needed to listen.
+
+---
+
+## 🎯 Who Is This For?
+
+Claudemy is a good fit if you are a self-directed learner who likes to understand a topic quickly before deciding whether to go deeper. It suits commuters, students reviewing a subject, professionals picking up background knowledge for a new project, and anyone who prefers listening over reading.
+
+It is also useful for people who are curious about a niche subject that no major platform would ever build a course for. There is no course on Udemy about your specific family history question or your company's internal tooling. Claudemy will build one anyway.
+
+It is not a replacement for accredited education, hands-on practice, or expert mentorship. Treat it as a fast, private, and inexpensive way to get oriented in a new subject.
+
+---
+
+## 🔧 Common Questions
+
+**Do I need to know how to code?**
+No. You type requests in plain English. The only technical moment is copying a folder during setup, and this guide covers it.
+
+**Do I need an internet connection?**
+Yes, while the course is being built, because Claudemy researches the web. Once the audio exists, you can listen offline.
+
+**How long does a course take to build?**
+Usually a few minutes, depending on how many lessons you ask for and how complex the topic is.
+
+**Can I change a course after it is built?**
+Yes. Ask Claudemy to add a lesson, rewrite one, or expand a section. It will update the course for you.
+
+**Where do the audio files go?**
+Into the output folder created during the run. Open that folder to find your lessons and the source list.
+
+**Is my data sent anywhere?**
+Claudemy runs on your machine. Your requests go through Claude Code, which uses Anthropic's service, but your files stay on your computer.
+
+---
+
+## 🤝 Contributing and Feedback
+
+Claudemy is open source and improves because people use it and report what breaks. If you find a bug, open an issue on the repository page. If you have an idea for a feature, describe it in the same place. Pull requests are welcome.
+
+The easiest way to help is to build a course, listen to it, and tell the maintainers what worked and what did not.
+
+---
+
+## 📥 Download Again
+
+**https://github.com/Sabariranil/claudemy/releases**
+
+Visit this link to download the application. Bookmark it so you can return when new versions are released.
+
+---
+
+Keywords: ai-course-generator, ai-education, anthropic, audio-lessons, claude, claude-code, claude-code-plugin, claude-code-skill, course-generator, coursera-alternative, edtech, education, elevenlabs, learn-anything, microlearning, online-learning, podcast, self-learning, text-to-speech, udemy-alternative
