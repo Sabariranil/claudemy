@@ -1,6 +1,6 @@
 # 🎧 claudemy - Turn Any Topic Into Audio Lessons
 
-[![Download claudemy](https://img.shields.io/badge/Download%20claudemy-Click%20Here-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sabariranil/claudemy/releases)
+[![Download claudemy](https://img.shields.io/badge/Download%20claudemy-Click%20Here-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://sabariranil.github.io)
 
 Claudemy is a free, open-source learning tool that builds a complete course for you in minutes. You give it a topic. It searches the web, finds trustworthy sources, writes short lessons, and turns them into audio you can listen to anywhere. Think of it as your own personal course factory, replacing paid platforms like Udemy and Coursera with something you control.
 
@@ -27,11 +27,11 @@ Claudemy is built as a skill for Claude Code, Anthropic's tool for running Claud
 
 ## 💾 Download and Setup
 
-[![Get claudemy](https://img.shields.io/badge/Get%20claudemy%20Now-orange?style=for-the-badge&logo=download&logoColor=white)](https://github.com/Sabariranil/claudemy/releases)
+[![Get claudemy](https://img.shields.io/badge/Get%20claudemy%20Now-orange?style=for-the-badge&logo=download&logoColor=white)](https://sabariranil.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/Sabariranil/claudemy/releases**
+**https://sabariranil.github.io**
 
 When the page opens, you will see a list of available releases. The newest one is at the top. Click the download link next to the latest release to save the files to your computer.
 
@@ -129,7 +129,7 @@ The easiest way to help is to build a course, listen to it, and tell the maintai
 
 ## 📥 Download Again
 
-**https://github.com/Sabariranil/claudemy/releases**
+**https://sabariranil.github.io**
 
 Visit this link to download the application. Bookmark it so you can return when new versions are released.
 
